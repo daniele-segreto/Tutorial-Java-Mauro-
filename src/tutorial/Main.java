@@ -142,6 +142,23 @@ public class Main {
 		else {
 			System.out.println("Hai perso");
 		}
+		
+		
+		// Ciclo For
+		for (int i=0; i < 10; i++) {
+			System.out.println(i);
+		}
+		System.out.println("Auguri: i (fuori dal ciclo)");
+		
+		for (int w=10; w > 0; w--) {
+			System.out.println(w);
+		}
+		System.out.println("Auguri: w (fuori dal ciclo)");
+		
+		for (int z=10; z > 0; z=z-2) { // decrementiamo di 1
+			System.out.println(z);
+		}
+		System.out.println("Auguri: z (fuori dal ciclo)");
 	}
 
 }
