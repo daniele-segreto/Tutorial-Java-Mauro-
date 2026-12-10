@@ -104,6 +104,44 @@ public class Main {
 				System.out.println("Input invalido");
 				break;
 		}
+		
+		
+		// Operatori Logici: &&, ||, !
+		System.out.println("Inserisci la tua età: ");
+		Scanner input2 = new Scanner(System.in);
+		int eta = input2.nextInt();
+		
+		if (eta >= 0 &&  eta < 19) {
+			System.out.println("Sei un adolescente");
+		}
+		else if (eta > 18 && eta < 65) {
+			System.out.println("Sei un adulto");
+		}
+		else if (eta > 65) {
+			System.out.println("Sei un anziano");
+		}
+		
+		System.out.println("Inserisci un valore numerico: ");
+		Scanner input3 = new Scanner(System.in);
+		int scelta = input3.nextInt();
+		
+		if (scelta == 0 || scelta ==1) {
+			System.out.println("Hai vinto");
+		}
+		else {
+			System.out.println("Hai perso");
+		}
+		
+		System.out.println("Inserisci un altro valore numerico: ");
+		Scanner input4 = new Scanner(System.in);
+		int scelta2 = input4.nextInt();
+		
+		if (scelta2 != 0 || scelta2 !=1) {
+			System.out.println("Hai vinto");
+		}
+		else {
+			System.out.println("Hai perso");
+		}
 	}
 
 }
