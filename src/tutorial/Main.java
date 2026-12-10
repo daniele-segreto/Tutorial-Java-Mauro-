@@ -155,10 +155,29 @@ public class Main {
 		}
 		System.out.println("Auguri: w (fuori dal ciclo)");
 		
-		for (int z=10; z > 0; z=z-2) { // decrementiamo di 1
+		for (int z=10; z > 0; z=z-2) { // decrementiamo di 2
 			System.out.println(z);
 		}
 		System.out.println("Auguri: z (fuori dal ciclo)");
+		
+		
+		// Ciclo While e Do While
+		Scanner input5 = new Scanner(System.in);
+		String inputUtente = "n";
+		
+		do {
+			System.out.println("Inserisci il carattere n per uscire da questo ciclo");
+			inputUtente = input.next();
+		} while (!inputUtente.equalsIgnoreCase("n"));
+		
+		/* String inputUtente = "";
+		// finchè l'utente non ha inserito la lettera "n" (ignorando maiuscole e minuscole)...
+		// ...non uscire dal ciclo
+		while(!inputUtente.equalsIgnoreCase("n")) {
+			System.out.println("Inserisci il carattere n per uscire da questo ciclo");
+			inputUtente = input.next();
+		} */
+		
 	}
 
 }
