@@ -198,6 +198,7 @@ public class Main {
 		
 		
 		// Ciclo While e Do While
+		System.out.println("CICLO WHILE E DO WHILE");
 		Scanner input5 = new Scanner(System.in);
 		String inputUtente = "n";
 		
@@ -240,6 +241,28 @@ public class Main {
 		for (int i = 0; i < colors.length; i++) {
 			System.out.println(colors[i]); // Stampa tutti gli elementi dell'array
 		}
+		
+		System.out.println("---------------");
+		
+		
+		// Array Bidimensionali (Matrici)
+		System.out.println("ARRAY BIDIMENSIONALI (MATRICI)");
+		int[][] numeri = { {1, 2, 3, 4}, {5, 6, 7, 8, 9}, {10} };
+		System.out.println(numeri[1][3]); // numero 8 ( 2° array = [1] / 4° elemento = [3] )
+		System.out.println(numeri[2][0]); // numero 10
+		
+		numeri[2][0] = 20;
+		System.out.println(numeri[2][0]); // era 10, adesso + 20
+		System.out.println("---------------");
+		
+		for (int i = 0; i < numeri.length; i++) {
+			for (int j = 0; j < numeri[i].length; j++) {
+				System.out.print(numeri[i][j]);
+			}
+			System.out.println();
+		}
+		
+		System.out.println("---------------");
 		
 	}
 
