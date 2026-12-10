@@ -6,11 +6,15 @@ public class Main {
 
 	public static void main(String[] args) {
 		// Print
+		System.out.println("-----PRIMI MESSAGGI-----");
 		System.out.println("Primo messaggio");
 		System.out.println("Secondo messaggio");
 		
+		System.out.println("---------------");
+		
 		
 		// Le Variabili
+		System.out.println("-----LE VARIABILI-----");
 		int numero = 0;
 		System.out.println(numero);
 		numero = 500;
@@ -20,10 +24,13 @@ public class Main {
 		parola = "Ciao Mondo";
 		System.out.println("La mia frase è: " + parola);
 		
+		System.out.println("---------------");
+		
 		
 		// Gli Input
-		/* Scanner scanner = new Scanner(System.in);
 		
+		/* Scanner scanner = new Scanner(System.in);
+		System.out.println("GLI INPUT");
 		System.out.println("Inserisci il tuo nome: ");
 		String nome;
 		nome = scanner.nextLine();
@@ -34,8 +41,11 @@ public class Main {
 		eta = scanner.nextInt();
 		System.out.println("Hai " + eta + " anni."); */
 		
+		System.out.println("---------------");
+		
 		
 		// Gli Operatori
+		System.out.println("-----GLI OPERATORI-----");
 		int numero2 = 15;
 		numero2 = numero2 - 5;
 		System.out.println(numero2);
@@ -45,8 +55,11 @@ public class Main {
 		num = (float)num / 4;
 		System.out.println(num);
 		
+		System.out.println("---------------");
 		
-		// Java "if" Statement
+		
+		// "If" Statement
+		System.out.println("-----IF STATEMENT-----");
 		int age = 19;
 		if (age > 18) {
 			System.out.println("La tua età è maggiore di 18");
@@ -56,23 +69,30 @@ public class Main {
 			System.out.println("Età minore di 18");
 		}
 		
+		System.out.println("---------------");
+		
 		
 		// Generare Numeri Random
+		System.out.println("-----GENERARE NUMERI RANDOM-----");
 		Random random = new Random();
 		int a = random.nextInt(); // random qualsiasi
 		System.out.println(a);
 		
+		
 		int b = random.nextInt(10) +1; // random da 0 a 9 (i numeri partono da 0| +1 per fare da 1 a 10)
 		System.out.println(b);
 		
-		double x = random.nextDouble(); // numero casuale Double
+		double x = random.nextDouble(); // numero double casuale/random
 		System.out.println(x);
 		
-		boolean y = random.nextBoolean();
+		boolean y = random.nextBoolean(); // booleano casuale/random
 		System.out.println(y);
+		
+		System.out.println("---------------");
 		
 		
 		// "Switch" Statement
+		System.out.println("-----SWITCH STATEMENT-----");
 		int giorno = 0;
 		System.out.println("Inserisci un valore da 1 a 7: ");
 		Scanner input = new Scanner(System.in);
@@ -105,8 +125,11 @@ public class Main {
 				break;
 		}
 		
+		System.out.println("---------------");
+		
 		
 		// Operatori Logici: &&, ||, !
+		System.out.println("-----OPERATORI LOGICI-----");
 		System.out.println("Inserisci la tua età: ");
 		Scanner input2 = new Scanner(System.in);
 		int eta = input2.nextInt();
@@ -121,6 +144,8 @@ public class Main {
 			System.out.println("Sei un anziano");
 		}
 		
+		System.out.println("---------------");
+		
 		System.out.println("Inserisci un valore numerico: ");
 		Scanner input3 = new Scanner(System.in);
 		int scelta = input3.nextInt();
@@ -131,6 +156,8 @@ public class Main {
 		else {
 			System.out.println("Hai perso");
 		}
+		
+		System.out.println("---------------");
 		
 		System.out.println("Inserisci un altro valore numerico: ");
 		Scanner input4 = new Scanner(System.in);
@@ -143,22 +170,31 @@ public class Main {
 			System.out.println("Hai perso");
 		}
 		
+		System.out.println("---------------");
+		
 		
 		// Ciclo For
+		System.out.println("-----CICLO FOR-----");
 		for (int i=0; i < 10; i++) {
 			System.out.println(i);
 		}
 		System.out.println("Auguri: i (fuori dal ciclo)");
+		
+		System.out.println("---------------");
 		
 		for (int w=10; w > 0; w--) {
 			System.out.println(w);
 		}
 		System.out.println("Auguri: w (fuori dal ciclo)");
 		
+		System.out.println("---------------");
+		
 		for (int z=10; z > 0; z=z-2) { // decrementiamo di 2
 			System.out.println(z);
 		}
 		System.out.println("Auguri: z (fuori dal ciclo)");
+		
+		System.out.println("---------------");
 		
 		
 		// Ciclo While e Do While
@@ -170,6 +206,8 @@ public class Main {
 			inputUtente = input.next();
 		} while (!inputUtente.equalsIgnoreCase("n"));
 		
+		System.out.println("---------------");
+		
 		/* String inputUtente = "";
 		// finchè l'utente non ha inserito la lettera "n" (ignorando maiuscole e minuscole)...
 		// ...non uscire dal ciclo
@@ -177,6 +215,31 @@ public class Main {
 			System.out.println("Inserisci il carattere n per uscire da questo ciclo");
 			inputUtente = input.next();
 		} */
+		
+		System.out.println("---------------");
+		
+		
+		// Array
+		System.out.println("-----ARRAY-----");
+		String[] colori = {"Giallo", "Rosso", "Blu"};
+		System.out.println(colori[1]); // Rosso
+		colori[1] = "Verde"; // sostituisco Rosso con Verde
+		System.out.println(colori[1]); // Verde
+		
+		System.out.println("---------------");
+		
+		// Dichiara e crea un array di 3 elementi (inizialmente null)
+		String[] colors = new String[3];
+		colors[0] = "Giallo";
+		colors[1] = "Rosso";
+		colors[2] = "Blu";
+		System.out.println(colors[2]); // Blu
+		
+		System.out.println("---------------");
+		
+		for (int i = 0; i < colors.length; i++) {
+			System.out.println(colors[i]); // Stampa tutti gli elementi dell'array
+		}
 		
 	}
 
