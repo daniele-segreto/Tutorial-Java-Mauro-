@@ -55,7 +55,21 @@ public class Main {
 		} else {
 			System.out.println("Età minore di 18");
 		}
-
+		
+		
+		// Generare Numeri Random
+		Random random = new Random();
+		int a = random.nextInt(); // random qualsiasi
+		System.out.println(a);
+		
+		int b = random.nextInt(10) +1; // random da 0 a 9 (i numeri partono da 0| +1 per fare da 1 a 10)
+		System.out.println(b);
+		
+		double x = random.nextDouble(); // numero casuale Double
+		System.out.println(x);
+		
+		boolean y = random.nextBoolean();
+		System.out.println(y);
 	}
 
 }
