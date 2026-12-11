@@ -490,6 +490,22 @@ public class Main {
 		
 		
 		System.out.println("---------------");
+		
+		
+		// Ereditarietà
+		System.out.println("-----EREDITARIETA'-----");
+		
+		Studente stu1 = new Studente();
+		stu1.cammina(); // Stai camminando
+		
+		Lavoratore lavoratore1 = new Lavoratore();
+		lavoratore1.cammina(); // Stai camminando
+		
+		stu1.stampaVoti(); // 7.5
+		lavoratore1.stampaLavoro(); // Il mio lavoro da operaio mi fa guadagnare 1500.0 euro
+		
+		
+		System.out.println("---------------");
 	}
 	
 	// funzione saluto (*1)
