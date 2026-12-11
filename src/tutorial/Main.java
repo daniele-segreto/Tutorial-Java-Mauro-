@@ -417,6 +417,25 @@ public class Main {
 		
 		System.out.println("---------------");
 		
+		
+		// OOP (Programmazione ad Oggetti) | (vedi il file: Automobile.java)
+		System.out.println("-----PROGRAMMAZIONE AD OGGETTI-----");
+
+		Automobile auto1 = new Automobile();
+
+		// assegno valori a due attributi
+		auto1.modello = "Model S";
+		auto1.marca = "Tesla";
+
+		// leggo e stampo gli attributi
+		System.out.println("Marca: " + auto1.marca + " | Modello: " + auto1.modello);
+
+		// chiamo i metodi
+		auto1.guida();
+		auto1.frena();
+
+		
+		System.out.println("---------------");
 	}
 	
 	// funzione saluto (*1)
