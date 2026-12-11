@@ -398,16 +398,36 @@ public class Main {
 		System.out.println("---------------");
 		
 		
-		// Metodi
+		// Metodi (*1)
 		System.out.println("-----METODI-----");
 		saluto("Mauro", 25); // chiamo la funziona saluto()
 		saluto("Lucia", 40); // posso richiamarla quante volte voglio (con prarametri differenti)
 		
+		
 		System.out.println("---------------");
+		
+		
+		// Restituire Valori con i Metodi (*2)
+		System.out.println("-----RESTITUIRE VALORI CON I METODI-----");
+		int aa = 5;
+		int bb = 10;
+		int cc = somma(aa, bb);
+		System.out.println(cc);
+		
+		
+		System.out.println("---------------");
+		
 	}
 	
+	// funzione saluto (*1)
 	static void saluto(String stringa, int eta) { // siamo fuori dal main
 		System.out.println("Ciao " + stringa + "! Hai " + eta + " anni.");
+	}
+	
+	// metodo somma (*2)
+	static int somma(int x, int y) {
+		int zz = x + y;
+		return zz; // è la stessa cosa di fare solo return x + y; (che è anche meglio)
 	}
 
 }
