@@ -506,6 +506,15 @@ public class Main {
 		
 		
 		System.out.println("---------------");
+		
+		
+		// Overriding dei Metodi
+		System.out.println("-----OVERRIDING DEI METODI-----");
+		Studente st1 = new Studente();
+		st1.stampaInfo();
+		
+		
+		System.out.println("---------------");
 	}
 	
 	// funzione saluto (*1)
