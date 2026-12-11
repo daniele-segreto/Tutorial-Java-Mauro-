@@ -10,6 +10,7 @@ public class Main {
 		System.out.println("Primo messaggio");
 		System.out.println("Secondo messaggio");
 		
+		
 		System.out.println("---------------");
 		
 		
@@ -23,6 +24,7 @@ public class Main {
 		String parola;
 		parola = "Ciao Mondo";
 		System.out.println("La mia frase è: " + parola);
+		
 		
 		System.out.println("---------------");
 		
@@ -41,6 +43,7 @@ public class Main {
 		eta = scanner.nextInt();
 		System.out.println("Hai " + eta + " anni."); */
 		
+		
 		System.out.println("---------------");
 		
 		
@@ -55,6 +58,7 @@ public class Main {
 		num = (float)num / 4;
 		System.out.println(num);
 		
+		
 		System.out.println("---------------");
 		
 		
@@ -68,6 +72,7 @@ public class Main {
 		} else {
 			System.out.println("Età minore di 18");
 		}
+		
 		
 		System.out.println("---------------");
 		
@@ -87,6 +92,7 @@ public class Main {
 		
 		boolean y = random.nextBoolean(); // booleano casuale/random
 		System.out.println(y);
+		
 		
 		System.out.println("---------------");
 		
@@ -125,6 +131,7 @@ public class Main {
 				break;
 		}
 		
+		
 		System.out.println("---------------");
 		
 		
@@ -144,6 +151,7 @@ public class Main {
 			System.out.println("Sei un anziano");
 		}
 		
+		
 		System.out.println("---------------");
 		
 		System.out.println("Inserisci un valore numerico: ");
@@ -157,6 +165,7 @@ public class Main {
 			System.out.println("Hai perso");
 		}
 		
+		
 		System.out.println("---------------");
 		
 		System.out.println("Inserisci un altro valore numerico: ");
@@ -169,6 +178,7 @@ public class Main {
 		else {
 			System.out.println("Hai perso");
 		}
+		
 		
 		System.out.println("---------------");
 		
@@ -194,11 +204,12 @@ public class Main {
 		}
 		System.out.println("Auguri: z (fuori dal ciclo)");
 		
+		
 		System.out.println("---------------");
 		
 		
 		// Ciclo While e Do While
-		System.out.println("CICLO WHILE E DO WHILE");
+		System.out.println("-----CICLO WHILE E DO WHILE-----");
 		Scanner input5 = new Scanner(System.in);
 		String inputUtente = "n";
 		
@@ -216,6 +227,7 @@ public class Main {
 			System.out.println("Inserisci il carattere n per uscire da questo ciclo");
 			inputUtente = input.next();
 		} */
+		
 		
 		System.out.println("---------------");
 		
@@ -242,11 +254,12 @@ public class Main {
 			System.out.println(colors[i]); // Stampa tutti gli elementi dell'array
 		}
 		
+		
 		System.out.println("---------------");
 		
 		
 		// Array Bidimensionali (Matrici)
-		System.out.println("ARRAY BIDIMENSIONALI (MATRICI)");
+		System.out.println("-----ARRAY BIDIMENSIONALI (MATRICI)-----");
 		int[][] numeri = { {1, 2, 3, 4}, {5, 6, 7, 8, 9}, {10} };
 		System.out.println(numeri[1][3]); // numero 8 ( 2° array = [1] / 4° elemento = [3] )
 		System.out.println(numeri[2][0]); // numero 10
@@ -262,7 +275,82 @@ public class Main {
 			System.out.println();
 		}
 		
+		
 		System.out.println("---------------");
+		
+		
+		// Break e Continue
+		System.out.println("-----BREAK E CONTINUE-----");
+		for (int i = 0; i < 10; i++) {
+			
+			if (i == 2) {
+				continue; // quando i è uguale a 2, salta questa posizione del ciclo (skippala)
+				// più precisamente: salta il resto del ciclo per i == 2 e va all'iterazione successiva
+			}
+			
+			System.out.println(i);
+			
+			if (i == 5) {
+				break; // quando i è uguale a 5, esce dal ciclo (lo interrompe)
+				// più precisamente: esce subito dal ciclo dopo aver stampato 5
+			}
+		}
+		
+		
+		System.out.println("---------------");
+		
+		
+		// Metodi sulle Stringhe
+		System.out.println("-----METODI SULLE STRINGHE-----");
+		String nome = "Mario";
+		String nome2 = "";
+		String nome3 = "    M a  rio    "; // per testare il metodo trim()
+		
+		boolean risultato1 = nome.equals("Mario");
+		System.out.println(risultato1); // true
+		
+		boolean risultato2 = nome.equals("mario");
+		System.out.println(risultato2); // false
+		
+		boolean risultato3 = nome.equalsIgnoreCase("mario");
+		System.out.println(risultato3); // true: ingora il "case sensitive"
+		
+		int risultato4 = nome.length();
+		System.out.println(risultato4); // 5: lunghezza del nome Mario
+		
+		boolean risultato5 = nome.isEmpty();
+		System.out.println(risultato5); // false: la variabile non è vuota (contiene un valore)
+		
+		boolean risultato6= nome2.isEmpty();
+		System.out.println(risultato6); // true: la variabile è vuota (non contiene un valore)
+		
+		char risultato7 = nome.charAt(2);
+		System.out.println(risultato7); // r: lettera all'indice 2 (terza lettera)
+		
+		char risultato8 = nome.charAt(4);
+		System.out.println(risultato8); // o: lettera all'indice 4 (quinta lettera)
+		
+		int risultato9 = nome.indexOf("r");
+		System.out.println(risultato9); // 2: indice della lettera "r"
+		
+		int risultato10 = nome.indexOf("f");
+		System.out.println(risultato10); // -1: la lettera "f" non è presente
+		
+		String risultato11 = nome3.trim();
+		System.out.println(risultato11); // M a  rio: elimina gli spazi al di fuori delle lettere (gli spazi tra una lettera e l'altra rimangono)
+		
+		String risultato12 = nome.replace("r", "l");
+		System.out.println(risultato12); // Malio: tutte le lettere "r" verranno sostituite dalla lettera "l"
+		
+		String risultato13 = nome.toUpperCase();
+		System.out.println(risultato13); // MARIO: tutto in maiuscolo
+		
+		String risultato14 = nome.toLowerCase();
+		System.out.println(risultato14); // mario: tutto in minuscolo
+		
+		
+		System.out.println("---------------");
+		
 		
 	}
 
