@@ -368,6 +368,24 @@ public class Main {
 			System.out.println(colorix.get(i));
 		}
 		
+		
+		System.out.println("---------------");
+		
+		
+		// Ciclo For-Each
+		for(String i : colorix) {
+			System.out.println(i);
+		}
+		
+		int[] numerix = {1, 2, 3, 4, 5};
+		for(int i : numerix) {
+			System.out.println(i);
+		}
+		
+		
+		System.out.println("---------------");
+		
+		
 	}
 
 }
