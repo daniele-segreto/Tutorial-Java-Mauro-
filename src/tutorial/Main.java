@@ -515,6 +515,19 @@ public class Main {
 		
 		
 		System.out.println("---------------");
+		
+		
+		// Classi "abstract"
+		System.out.println("-----CLASSI ABSTRACT-----");
+		
+		Macchina macchina1 = new Macchina();
+		macchina1.accellera();
+		
+		// E' impossibile istanziare un oggetto della classe veicolo (perchè è una classe di tipo abstract)
+		// Veicolo veicolo1 = new Veicolo();
+		
+		
+		System.out.println("---------------");
 	}
 	
 	// funzione saluto (*1)
