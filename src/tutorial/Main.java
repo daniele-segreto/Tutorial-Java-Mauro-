@@ -398,6 +398,16 @@ public class Main {
 		System.out.println("---------------");
 		
 		
+		// Metodi
+		System.out.println("-----METODI-----");
+		saluto("Mauro", 25); // chiamo la funziona saluto()
+		saluto("Lucia", 40); // posso richiamarla quante volte voglio (con prarametri differenti)
+		
+		System.out.println("---------------");
+	}
+	
+	static void saluto(String stringa, int eta) { // siamo fuori dal main
+		System.out.println("Ciao " + stringa + "! Hai " + eta + " anni.");
 	}
 
 }
