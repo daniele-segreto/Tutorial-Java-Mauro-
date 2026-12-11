@@ -479,6 +479,17 @@ public class Main {
 		
 		
 		System.out.println("---------------");
+		// Passare Oggetti come Parametro
+		System.out.println("-----PASSARE OGGETTI COME PARAMETRO-----");
+		Auto auto6 = new Auto("Fiat", "Tipo");
+		Garage garage = new Garage();
+		Auto auto7 = new Auto("Ford", "Fiesta");
+		
+		garage.parcheggia(auto6); // Hai parcheggiato una Fiat Tipo
+		garage.parcheggia(auto7); // Hai parcheggiato una Ford Fiesta
+		
+		
+		System.out.println("---------------");
 	}
 	
 	// funzione saluto (*1)
