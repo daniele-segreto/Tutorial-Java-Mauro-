@@ -423,6 +423,10 @@ public class Main {
 
 		Automobile auto1 = new Automobile("Model S", "Tesla", 2012, 90000.00f, "Blu");
 		Automobile auto2 = new Automobile("Panda", "Fiat", 2019, 13000.00f, "Giallo");
+		
+		Automobile auto3 = new Automobile("Panda", "Fiat");
+		Automobile auto4 = new Automobile();
+		Automobile auto5 = new Automobile("Fiesta", "Ford", "Grigio");
 
 		// assegno valori a due attributi
 		// auto1.modello = "Model S";
@@ -439,12 +443,19 @@ public class Main {
 		auto1.guida();
 		auto1.frena(); */
 		
-		// SCOPE DELLE VRIABILI
+		// Scope delle Variabili
 		System.out.println("-----SCOPE DELLE VARIABILI-----");
 		auto1.stampaInfo(); // vedi classe: Automobile.java
 		System.out.println("---------------");
 		auto2.stampaInfo();
 		
+		System.out.println("---------------");
+		
+		// Costruttori Overloaded
+		System.out.println("-----COSTRUTTORI OVERLOADED-----");
+		auto3.stampaInfo(); // auto con 2 parametri attivi
+		auto4.stampaInfo(); // auto senza parametri attivi (costruttore vuoto)
+		auto5.stampaInfo(); // auto con 3 parametri attivi
 		
 		System.out.println("---------------");
 	}

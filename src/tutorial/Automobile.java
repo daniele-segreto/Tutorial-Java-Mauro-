@@ -8,7 +8,25 @@ public class Automobile {
 	float prezzo;
 	String colore;
 	
-	// costruttore
+	//costruttore vuoto
+	Automobile() {
+		
+	}
+	
+	// costruttore con 3parametri
+	Automobile(String mod, String mar, String col) {
+		modello = mod;
+		marca = mar;
+		colore = col;
+	}
+	
+	// costruttore con 2 parametri
+	Automobile(String mod, String mar) {
+		modello = mod;
+		marca = mar;
+	}
+	
+	// costruttore con 5 parametri
 	Automobile(String mod, String mar, int a, float pr, String col) {
 		modello = mod;
 		marca = mar;
@@ -17,6 +35,7 @@ public class Automobile {
 		colore = col;
 	}
 	
+	// metodi: le azioni/funzioni della nostra classe
 	void stampaInfo() {
 		System.out.println("");
 	    System.out.println("Marca: " + marca);
@@ -25,9 +44,6 @@ public class Automobile {
 	    System.out.println("Prezzo: " + prezzo);
 	    System.out.println("Colore: " + colore);
 	}
-
-	
-	// metodi: le funzioni della nostra classe
 	void guida() {
 		System.out.println("Stai guidando bene la macchina");
 	}
