@@ -354,6 +354,7 @@ public class Main {
 		
 		
 		// ArrayList
+		System.out.println("-----ARRAYLIST-----");
 		ArrayList<String> colorix = new ArrayList<String>();
 		colorix.add("Blu");
 		colorix.add("Rosso");
@@ -373,6 +374,7 @@ public class Main {
 		
 		
 		// Ciclo For-Each
+		System.out.println("-----CICLO FOR-EACH-----");
 		for(String i : colorix) {
 			System.out.println(i);
 		}
@@ -381,6 +383,16 @@ public class Main {
 		for(int i : numerix) {
 			System.out.println(i);
 		}
+		
+		
+		System.out.println("---------------");
+		
+		
+		// Variabili "final"
+		System.out.println("-----VARIABILI FINAL-----");
+		final float PI = 3.14f;
+		// PI = 5; // è una costante (final), non può essere riassegnata
+		System.out.println(PI);
 		
 		
 		System.out.println("---------------");
