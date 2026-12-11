@@ -1,5 +1,6 @@
 package tutorial;
 import java.util.Scanner;
+import java.util.ArrayList;
 import java.util.Random;
 
 public class Main {
@@ -351,6 +352,21 @@ public class Main {
 		
 		System.out.println("---------------");
 		
+		
+		// ArrayList
+		ArrayList<String> colorix = new ArrayList<String>();
+		colorix.add("Blu");
+		colorix.add("Rosso");
+		colorix.add("Giallo");
+		
+		colorix.set(1, "Verde"); // sostituisce "Rosso" (indice 1) con "Verde"
+		colorix.remove(1); // rimuove "Verde" (indice 1)
+		
+		// colorix.clear(); // elimina tutti gli elementi all'interno dell'ArrayList
+		
+		for (int i = 0; i < colorix.size(); i++) {
+			System.out.println(colorix.get(i));
+		}
 		
 	}
 
