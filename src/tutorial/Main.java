@@ -418,19 +418,24 @@ public class Main {
 		System.out.println("---------------");
 		
 		
-		// OOP (Programmazione ad Oggetti) | (vedi il file: Automobile.java)
+		// OOP (Programmazione ad Oggetti + Costruttori) | (vedi il file: Automobile.java)
 		System.out.println("-----PROGRAMMAZIONE AD OGGETTI-----");
 
-		Automobile auto1 = new Automobile();
+		Automobile auto1 = new Automobile("Model S", "Tesla", 2012, 90000.00f, "Blu");
+		Automobile auto2 = new Automobile("Panda", "Fiat", 2019, 13000.00f, "Giallo");
 
 		// assegno valori a due attributi
-		auto1.modello = "Model S";
-		auto1.marca = "Tesla";
+		// auto1.modello = "Model S";
+		// auto1.marca = "Tesla";
 
 		// leggo e stampo gli attributi
 		System.out.println("Marca: " + auto1.marca + " | Modello: " + auto1.modello);
+		System.out.println("-----COSTRUTTORI-----");
+		System.out.println("Marca: " + auto2.marca + " | Modello: " + auto2.modello +
+				" | Anno: " + auto2.anno + " | Prezzo: " + auto2.prezzo + " | Colore: " + auto2.colore);
 
 		// chiamo i metodi
+		System.out.println("-----METODI-----");
 		auto1.guida();
 		auto1.frena();
 
