@@ -17,6 +17,16 @@ public class Automobile {
 		colore = col;
 	}
 	
+	void stampaInfo() {
+		System.out.println("");
+	    System.out.println("Marca: " + marca);
+	    System.out.println("Modello: " + modello);
+	    System.out.println("Anno: " + anno);
+	    System.out.println("Prezzo: " + prezzo);
+	    System.out.println("Colore: " + colore);
+	}
+
+	
 	// metodi: le funzioni della nostra classe
 	void guida() {
 		System.out.println("Stai guidando bene la macchina");
