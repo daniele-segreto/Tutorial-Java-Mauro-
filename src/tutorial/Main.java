@@ -449,13 +449,34 @@ public class Main {
 		System.out.println("---------------");
 		auto2.stampaInfo();
 		
+		
 		System.out.println("---------------");
+		
 		
 		// Costruttori Overloaded
 		System.out.println("-----COSTRUTTORI OVERLOADED-----");
 		auto3.stampaInfo(); // auto con 2 parametri attivi
 		auto4.stampaInfo(); // auto senza parametri attivi (costruttore vuoto)
 		auto5.stampaInfo(); // auto con 3 parametri attivi
+		
+		
+		System.out.println("---------------");
+		
+		
+		// Array di Oggetti
+		System.out.println("-----ARRAY DI OGGETTI-----");
+		int[] numbers = new int[3];
+		Squadra[] squadre = new Squadra[3];
+		
+		squadre[0] = new Squadra("Juventus");
+		Squadra squadra1 = new Squadra("Inter");
+		squadre[1] = squadra1;
+		squadre[2] = new Squadra("Milan");
+		
+		for(int i=0; i<squadre.length; i++) {
+			System.out.println(squadre[i].nome);
+		}
+		
 		
 		System.out.println("---------------");
 	}
